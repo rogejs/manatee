@@ -1,5 +1,5 @@
 {
-  "name": "@manatee/store",
+  "name": "@manatee-js/store",
   "version": "0.1.0",
   "description": "Lightweight, high-performance state management library for React",
   "type": "module",
@@ -22,7 +22,7 @@
   "license": "MIT",
   "private": false,
   "scripts": {
-    "build": "bun build ./src/index.ts --outdir ./dist --target=browser --format=esm --sourcemap --external react --external react-dom && bunx tsc --noEmit false --emitDeclarationOnly --declaration"
+    "build": "bun build ./src/index.ts --outdir ./dist --target=browser --format=esm --sourcemap --external react --external react-dom && bunx tsc --emitDeclarationOnly --declaration --outDir ./dist"
   },
   "peerDependencies": {
     "react": ">=18.0.0",
