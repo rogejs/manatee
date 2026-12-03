@@ -1,15 +1,11 @@
-# store
+# @manatee-js/store
 
-To install dependencies:
+Lightweight library for React's global state management. High performance, easy to use.
 
-```bash
-bun install
-```
-
-To run:
+## Installation
 
 ```bash
-bun run index.ts
+bun add @manatee-js/store
+# hoặc
+npm install @manatee-js/store
 ```
-
-This project was created using `bun init` in bun v1.4.0. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
